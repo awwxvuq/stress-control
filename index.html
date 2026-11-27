@@ -9,11 +9,11 @@
     <meta http-equiv="X-Content-Type-Options" content="nosniff">
     <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
     <meta http-equiv="Permissions-Policy" content="geolocation=(), microphone=(), camera=()">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; script-src 'self'; font-src 'self' https://fonts.gstatic.com https://fonts.googleapis.com; connect-src 'self'; frame-ancestors 'self';">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; script-src 'self'; font-src 'self' https://fonts.gstatic.com https://fonts.googleapis.com; connect-src 'self';">
+
     <title>Стресс под контролем — Design your calm</title>
 
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 0 L13.5 9 L24 12 L13.5 15 L12 24 L10.5 15 L0 12 L10.5 9 Z' fill='%23536878'/%3E%3C/svg%3E">
-    
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M12 0 L13.5 9 L24 12 L13.5 15 L12 24 L10.5 15 L0 12 L10.5 9 Z' fill='%23536878'/></svg>">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,6 +22,36 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+<div class="decor" aria-hidden="true">
+    <svg class="sparkle sparkle-1" viewBox="0 0 24 24">
+        <path d="M12 0 C12 8, 16 12, 24 12 C16 12, 12 16, 12 24 C12 16, 8 12, 0 12 C8 12, 12 8, 12 0 Z" fill="#AFCBE3"/>
+    </svg>
+    <svg class="sparkle sparkle-2" viewBox="0 0 24 24">
+        <path d="M12 0 C12 8, 16 12, 24 12 C16 12, 12 16, 12 24 C12 16, 8 12, 0 12 C8 12, 12 8, 12 0 Z" fill="#C9DEEF"/>
+    </svg>
+    <svg class="sparkle sparkle-3" viewBox="0 0 24 24">
+        <path d="M12 0 C12 8, 16 12, 24 12 C16 12, 12 16, 12 24 C12 16, 8 12, 0 12 C8 12, 12 8, 12 0 Z" fill="#AFCBE3"/>
+    </svg>
+    <svg class="sparkle sparkle-4" viewBox="0 0 24 24">
+        <path d="M12 0 C12 8, 16 12, 24 12 C16 12, 12 16, 12 24 C12 16, 8 12, 0 12 C8 12, 12 8, 12 0 Z" fill="#C9DEEF"/>
+    </svg>
+
+    <svg class="flower" viewBox="0 0 100 100" width="140" height="140">
+        <g fill="none" stroke="#AFCBE3" stroke-width="0.8" opacity="0.6">
+            <ellipse cx="50" cy="25" rx="12" ry="22" transform="rotate(0 50 50)"/>
+            <ellipse cx="50" cy="25" rx="12" ry="22" transform="rotate(72 50 50)"/>
+            <ellipse cx="50" cy="25" rx="12" ry="22" transform="rotate(144 50 50)"/>
+            <ellipse cx="50" cy="25" rx="12" ry="22" transform="rotate(216 50 50)"/>
+            <ellipse cx="50" cy="25" rx="12" ry="22" transform="rotate(288 50 50)"/>
+        </g>
+        <circle cx="50" cy="50" r="6" fill="none" stroke="#AFCBE3" stroke-width="0.8" opacity="0.6"/>
+    </svg>
+
+    <svg class="wave-line" viewBox="0 0 400 60" preserveAspectRatio="none">
+        <path d="M0,30 Q50,10 100,30 T200,30 T300,30 T400,30" fill="none" stroke="#C9DEEF" stroke-width="1" stroke-linecap="round"/>
+    </svg>
+</div>
 
 <header class="header" role="banner">
     <div class="container header__inner">
@@ -61,7 +91,7 @@
                 <div class="hero__blob hero__blob-3"></div>
                 <div class="hero__flower-aura">
                     <div class="hero__flower-glow"></div>
-                    <img src="images/flower.png"
+                    <img src="images/цветок.png"
                          alt="Акварельный синий цветок — символ спокойствия и баланса"
                          width="320" height="320"
                          fetchpriority="high"
@@ -249,19 +279,19 @@
             </div>
             <div class="gallery" data-gallery>
                 <figure class="gallery__item fade-in-up">
-                    <img src="images/morning-mist.jpg" alt="Утренний туман" class="gallery__img" loading="lazy">
+                    <img src="images/Утренний туман.jpg" alt="Утренний туман" class="gallery__img" loading="lazy">
                     <figcaption><strong>Утренний туман</strong><span>Природа снижает кортизол на 15%</span></figcaption>
                 </figure>
                 <figure class="gallery__item fade-in-up">
-                    <img src="images/lavender-field.jpg" alt="Лавандовое поле" class="gallery__img" loading="lazy">
+                    <img src="images/Лавандовое поле.jpg" alt="Лавандовое поле" class="gallery__img" loading="lazy">
                     <figcaption><strong>Лавандовое поле</strong><span>Аромат лаванды снижает тревожность</span></figcaption>
                 </figure>
                 <figure class="gallery__item fade-in-up">
-                    <img src="images/calm-water.jpg" alt="Тихая вода" class="gallery__img" loading="lazy">
+                    <img src="images/Тихая вода.jpg" alt="Тихая вода" class="gallery__img" loading="lazy">
                     <figcaption><strong>Тихая вода</strong><span>Вода символизирует поток и отпускание</span></figcaption>
                 </figure>
                 <figure class="gallery__item fade-in-up">
-                    <img src="images/forest-clouds.jpg" alt="Лесные лучи" class="gallery__img" loading="lazy">
+                    <img src="images/Лесные тучи.jpg" alt="Лесные лучи" class="gallery__img" loading="lazy">
                     <figcaption><strong>Лесные лучи</strong><span>Shinrin-yoku — японская практика лесных ванн</span></figcaption>
                 </figure>
             </div>
