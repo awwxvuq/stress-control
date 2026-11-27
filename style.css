@@ -356,26 +356,32 @@ body.js-ready .fade-in-up.visible { opacity: 1; transform: translateY(0); }
     .nav__toggle.open span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
     .stats { grid-template-columns: 1fr; gap: 1rem; }
     .stat-card__divider { display: none; }
-    .signs-grid {
+     .signs-grid {
         grid-template-columns: 1fr;
         gap: 1.5rem;
         padding: 0 1.5rem;
     }
     .sign-card {
-        flex-direction: row;
+        flex-direction: column;
         height: auto;
-        padding: 1rem;
+        padding: 1.25rem;
         align-items: center;
-        gap: 1rem;
+        text-align: center;
     }
     .sign-card__img {
-        width: 120px;
-        height: 120px;
+        width: 100%;
+        height: 180px;
         flex-shrink: 0;
-        margin-bottom: 0;
+        margin-bottom: 1rem;
     }
-    .sign-card h4 { font-size: 1.1rem; margin-bottom: 0.25rem; }
-    .sign-card p { font-size: 0.85rem; line-height: 1.4; }
+    .sign-card h4 {
+        font-size: 1.2rem;
+        margin-bottom: 0.5rem;
+    }
+    .sign-card p {
+        font-size: 0.9rem;
+        line-height: 1.5;
+    }
     .about-action__columns { grid-template-columns: 1fr; gap: 2rem; }
     .diary { grid-template-columns: 1fr; gap: 2rem; }
     .quiz, .diary-card, .breathing-card { padding: 2rem 1.5rem; }
@@ -402,4 +408,55 @@ body.js-ready .fade-in-up.visible { opacity: 1; transform: translateY(0); }
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
     .sparkle, .hero__blob, .hero__flower-img, .hero__flower-glow, .hero__flower-glow::after { animation: none !important; }
+}
+
+
+html, body {
+    overflow-x: hidden !important;
+    max-width: 100vw !important;
+}
+
+*, *::before, *::after {
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+}
+
+@media (max-width: 768px) {
+    .sign-card {
+        flex-direction: column !important;
+        height: auto !important;
+        padding: 1.25rem !important;
+        align-items: center !important;
+        text-align: center !important;
+        overflow: hidden !important;
+    }
+    .sign-card__img {
+        width: 100% !important;
+        max-width: 100% !important;
+        height: 180px !important;
+        margin-bottom: 1rem !important;
+    }
+    .sign-card h4,
+    .sign-card p {
+        width: 100% !important;
+        max-width: 100% !important;
+        word-wrap: break-word !important;
+        overflow-wrap: break-word !important;
+    }
+    .signs-grid {
+        padding: 0 1rem !important;
+        overflow: hidden !important;
+    }
+    .container {
+        overflow: hidden !important;
+    }
+    .mood-picker {
+        flex-wrap: wrap !important;
+    }
+    .hero__inner,
+    .about-action__columns,
+    .diary,
+    .gallery {
+        overflow: hidden !important;
+    }
 }
