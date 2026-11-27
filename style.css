@@ -862,3 +862,10 @@ body.js-ready .fade-in-up.visible { opacity: 1; transform: translateY(0); }
     .gallery-modal__info { padding: 1rem 1.25rem 1.5rem; }
     .gallery-modal__title { font-size: 1.25rem; }
 }
+
+@media (max-width: 768px) {
+    .flower,
+    .wave-line {
+        display: none !important;
+    }
+}
