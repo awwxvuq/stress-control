@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Стресс под контролем — интерактивный ресурс для молодёжи: тест уровня стресса, тренажёр дыхания, дневник настроения.">
+    <meta name="theme-color" content="#F7FBFE">
+
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Permissions-Policy" content="geolocation=(), microphone=(), camera=()">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; script-src 'self'; font-src 'self' https://fonts.gstatic.com https://fonts.googleapis.com; connect-src 'self'; frame-ancestors 'self';">
+    <title>Стресс под контролем — Design your calm</title>
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 0 L13.5 9 L24 12 L13.5 15 L12 24 L10.5 15 L0 12 L10.5 9 Z' fill='%23536878'/%3E%3C/svg%3E">
+    
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="decor" aria-hidden="true">
+    <svg class="sparkle sparkle-1" viewBox="0 0 24 24">
+        <path d="M12 0 C12 8, 16 12, 24 12 C16 12, 12 16, 12 24 C12 16, 8 12, 0 12 C8 12, 12 8, 12 0 Z" fill="#AFCBE3"/>
+    </svg>
+    <svg class="sparkle sparkle-2" viewBox="0 0 24 24">
+        <path d="M12 0 C12 8, 16 12, 24 12 C16 12, 12 16, 12 24 C12 16, 8 12, 0 12 C8 12, 12 8, 12 0 Z" fill="#C9DEEF"/>
+    </svg>
+    <svg class="sparkle sparkle-3" viewBox="0 0 24 24">
+        <path d="M12 0 C12 8, 16 12, 24 12 C16 12, 12 16, 12 24 C12 16, 8 12, 0 12 C8 12, 12 8, 12 0 Z" fill="#AFCBE3"/>
+    </svg>
+    <svg class="sparkle sparkle-4" viewBox="0 0 24 24">
+        <path d="M12 0 C12 8, 16 12, 24 12 C16 12, 12 16, 12 24 C12 16, 8 12, 0 12 C8 12, 12 8, 12 0 Z" fill="#C9DEEF"/>
+    </svg>
+
+    <svg class="flower" viewBox="0 0 100 100" width="140" height="140">
+        <g fill="none" stroke="#AFCBE3" stroke-width="0.8" opacity="0.6">
+            <ellipse cx="50" cy="25" rx="12" ry="22" transform="rotate(0 50 50)"/>
+            <ellipse cx="50" cy="25" rx="12" ry="22" transform="rotate(72 50 50)"/>
+            <ellipse cx="50" cy="25" rx="12" ry="22" transform="rotate(144 50 50)"/>
+            <ellipse cx="50" cy="25" rx="12" ry="22" transform="rotate(216 50 50)"/>
+            <ellipse cx="50" cy="25" rx="12" ry="22" transform="rotate(288 50 50)"/>
+        </g>
+        <circle cx="50" cy="50" r="6" fill="none" stroke="#AFCBE3" stroke-width="0.8" opacity="0.6"/>
+    </svg>
+
+    <svg class="wave-line" viewBox="0 0 400 60" preserveAspectRatio="none">
+        <path d="M0,30 Q50,10 100,30 T200,30 T300,30 T400,30" fill="none" stroke="#C9DEEF" stroke-width="1" stroke-linecap="round"/>
+    </svg>
+</div>
+
+<header class="header" role="banner">
+    <div class="container header__inner">
+        <a href="#home" class="logo" aria-label="Стресс-контроль — на главную">
+            <span>Стресс-контроль</span>
+        </a>
+        <nav class="nav" aria-label="Главная навигация">
+            <button class="nav__toggle" aria-label="Открыть меню" aria-expanded="false" data-nav-toggle>
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav__list" data-nav-list>
+                <li><a href="#about" class="nav__link">О проекте</a></li>
+                <li><a href="#test" class="nav__link">Тест</a></li>
+                <li><a href="#breathing" class="nav__link">Дыхание</a></li>
+                <li><a href="#diary" class="nav__link">Дневник</a></li>
+                <li><a href="#gallery" class="nav__link">Галерея</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section id="home" class="hero">
+        <div class="container hero__inner">
+            <div class="hero__content fade-in-up">
+                <h1 class="hero__title">Создай свое <em>спокойствие.</em></h1>
+                <p class="hero__subtitle">Пространство, где ты можешь остановиться, выдохнуть и услышать себя. Без шума, без оценок — только тишина и забота.</p>
+                <div class="hero__cta">
+                    <a href="#test" class="btn btn--primary">Пройти тест <span class="btn__arrow">→</span></a>
+                    <a href="#gallery" class="btn btn--ghost">Галерея</a>
+                </div>
+            </div>
+
+            <div class="hero__visual fade-in-up" aria-hidden="true">
+                <div class="hero__blob hero__blob-1"></div>
+                <div class="hero__blob hero__blob-2"></div>
+                <div class="hero__blob hero__blob-3"></div>
+                <div class="hero__flower-aura">
+                    <div class="hero__flower-glow"></div>
+                    <img src="images/flower.png"
+                         alt="Акварельный синий цветок — символ спокойствия и баланса"
+                         width="320" height="320"
+                         fetchpriority="high"
+                         decoding="async"
+                         class="hero__flower-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2 class="section__title">Почему это важно</h2>
+                <p class="section__subtitle">Стресс — не слабость. Это сигнал организма, который нужно услышать вовремя.</p>
+            </div>
+
+            <div class="about-intro fade-in-up">
+                <p>Каждый день мы сталкиваемся с дедлайнами, экзаменами, социальным давлением и бесконечным потоком информации. Организм реагирует на это выбросом кортизола и адреналина — гормонов стресса. Кратковременный стресс мобилизует силы, но хронический — истощает тело и психику.</p>
+                <p>Исследования показывают: 5 минут ежедневной дыхательной практики снижают уровень тревожности на 30%, а прогулка без телефона восстанавливает внимание за 15 минут. Это не магия — это нейробиология.</p>
+            </div>
+
+            <div class="stats">
+                <article class="stat-card fade-in-up">
+                    <span class="stat-card__num">78%</span>
+                    <p class="stat-card__text">студентов испытывают хронический стресс во время сессии</p>
+                    <div class="stat-card__divider"></div>
+                </article>
+                <article class="stat-card fade-in-up">
+                    <span class="stat-card__num">5 мин</span>
+                    <p class="stat-card__text">дыхательных практик в день снижают тревожность на 30%</p>
+                    <div class="stat-card__divider"></div>
+                </article>
+                <article class="stat-card fade-in-up">
+                    <span class="stat-card__num">100%</span>
+                    <p class="stat-card__text">бесплатно и без регистрации — только для тебя</p>
+                </article>
+            </div>
+
+            <div class="signs-grid">
+                <div class="sign-card">
+                    <img src="images/бессоница.jpg"
+                         alt="Уставший человек не может уснуть ночью"
+                         width="200" height="200"
+                         loading="lazy" decoding="async"
+                         class="sign-card__img">
+                    <h4>Бессонница</h4>
+                    <p>Трудно заснуть, мысли крутятся по кругу</p>
+                </div>
+                <div class="sign-card">
+                    <img src="images/раздражительность.jpg"
+                         alt="Раздражённый человек в момент вспышки гнева"
+                         width="200" height="200"
+                         loading="lazy" decoding="async"
+                         class="sign-card__img">
+                    <h4>Раздражительность</h4>
+                    <p>Вспышки гнева по мелочам, нетерпение</p>
+                </div>
+                <div class="sign-card">
+                    <img src="images/рассеянность.jpg"
+                         alt="Человек в растерянности, не может сосредоточиться"
+                         width="200" height="200"
+                         loading="lazy" decoding="async"
+                         class="sign-card__img">
+                    <h4>Рассеянность</h4>
+                    <p>Трудно сосредоточиться, забывчивость</p>
+                </div>
+                <div class="sign-card">
+                    <img src="images/усталость.jpg"
+                         alt="Истощённый человек без сил"
+                         width="200" height="200"
+                         loading="lazy" decoding="async"
+                         class="sign-card__img">
+                    <h4>Усталость</h4>
+                    <p>Нет сил даже после сна, тяжесть в теле</p>
+                </div>
+            </div>
+
+            <div class="about-action fade-in-up">
+                <h3 class="about-action__title">Что можно сделать прямо сейчас</h3>
+                <p class="about-action__intro">Стресс поддаётся управлению. Не нужно ждать, пока он станет невыносимым. Начните с малого:</p>
+                <div class="about-action__columns">
+                    <div class="about-action__col">
+                        <h4 class="about-action__col-title">Тело</h4>
+                        <ul class="about-action__list">
+                            <li><strong>Холодная вода на лицо</strong> — активирует рефлекс ныряльщика и мгновенно успокаивает нервную систему</li>
+                            <li><strong>Прогрессивная релаксация</strong> — поочерёдно напрягай и расслабляй мышцы от стоп до макушки за 5 минут</li>
+                            <li><strong>Растяжка или йога</strong> — 10 минут снимают мышечные зажимы, в которых «живёт» стресс</li>
+                            <li><strong>Тёплый душ или ванна</strong> — тепло снижает уровень кортизола и помогает уснуть</li>
+                            <li><strong>Объятия с близким или питомцем</strong> — 20 секунд объятий вырабатывают окситоцин, гормон доверия и спокойствия</li>
+                        </ul>
+                    </div>
+                    <div class="about-action__col">
+                        <h4 class="about-action__col-title">Разум</h4>
+                        <ul class="about-action__list">
+                            <li><strong>Техника 5-4-3-2-1</strong> — назови 5 предметов, которые видишь, 4 звука, 3 прикосновения, 2 запаха, 1 вкус</li>
+                            <li><strong>«Выгрузка мыслей» на бумагу</strong> — выпиши всё, что крутится в голове перед сном, чтобы мозг перестал это держать</li>
+                            <li><strong>Правило 20 минут без экрана</strong> — за час до сна убери телефон, синий свет подавляет мелатонин</li>
+                            <li><strong>Список из 3 благодарностей</strong> — каждый вечер записывай три вещи, за которые ты благодарен</li>
+                            <li><strong>Творчество без цели</strong> — рисуй, лепи, раскрашивай. Процесс важнее результата — это форма медитации</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="test" class="section">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2 class="section__title">Тест: уровень твоего стресса</h2>
+                <p class="quiz__subtitle">10 вопросов — 3 минуты — персональные рекомендации</p>
+            </div>
+            <div class="quiz fade-in-up" data-quiz>
+                <div class="quiz__progress" aria-hidden="true"><div class="quiz__progress-bar" data-quiz-progress></div></div>
+                <div class="quiz__content" data-quiz-content></div>
+                <div class="quiz__result" data-quiz-result hidden></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="breathing" class="section">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2 class="section__title">Тренажёр дыхания «4-7-8»</h2>
+                <p class="section__subtitle">Техника доктора Эндрю Вейла — помогает уснуть и снять тревогу за 2 минуты</p>
+            </div>
+            <div class="breathing-card fade-in-up">
+                <div class="breathing" data-breathing>
+                    <div class="breathing__circle" data-breathing-circle>
+                        <span class="breathing__phase" data-breathing-phase>Готов?</span>
+                        <span class="breathing__timer" data-breathing-timer></span>
+                    </div>
+                    <div class="breathing__controls">
+                        <button class="btn btn--primary" data-breathing-start>Начать</button>
+                        <button class="btn btn--ghost" data-breathing-stop disabled>Остановить</button>
+                    </div>
+                    <p class="breathing__hint">Вдох (4 сек) → Задержка (7 сек) → Выдох (8 сек)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="diary" class="section">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2 class="section__title">Дневник настроения</h2>
+                <p class="section__subtitle">Отмечай состояние каждый день — данные хранятся только в твоём браузере</p>
+            </div>
+            <div class="diary-card fade-in-up">
+                <div class="diary">
+                    <div class="diary__calendar" data-diary-calendar></div>
+                    <form class="diary__form" data-diary-form novalidate>
+                        <label class="diary__label" for="diary-date">Выбранная дата</label>
+                        <input type="text" id="diary-date" class="diary__date" data-diary-date readonly>
+                        <fieldset class="diary__moods">
+                            <legend>Как ты себя чувствуешь?</legend>
+                            <div class="mood-picker">
+                                <button type="button" class="mood-text" data-mood="2">Плохо</button>
+                                <button type="button" class="mood-text" data-mood="3">Нормально</button>
+                                <button type="button" class="mood-text" data-mood="4">Хорошо</button>
+                                <button type="button" class="mood-text" data-mood="5">Отлично</button>
+                            </div>
+                        </fieldset>
+                        <label class="diary__label" for="diary-note">Что повлияло на настроение?</label>
+                        <textarea id="diary-note" class="diary__note" data-diary-note maxlength="200" placeholder="Коротко опиши свой день..."></textarea>
+                        <small class="diary__counter"><span data-diary-counter>0</span>/200</small>
+                        <div class="diary__actions">
+                            <button type="submit" class="btn btn--primary">Сохранить</button>
+                            <button type="button" class="btn btn--ghost" data-diary-clear>Очистить</button>
+                        </div>
+                        <p class="diary__status" data-diary-status aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+            <p class="privacy-note">Все данные хранятся локально в твоём браузере. Мы не собираем и не передаём персональные данные.</p>
+        </div>
+    </section>
+
+    <section id="gallery" class="section">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2 class="section__title">Галерея спокойствия</h2>
+                <p class="section__subtitle">4 абстрактных пространства для визуальной медитации</p>
+            </div>
+            <div class="gallery" data-gallery>
+                <figure class="gallery__item fade-in-up">
+                    <img src="images/morning-mist.jpg" alt="Утренний туман" class="gallery__img" loading="lazy">
+                    <figcaption><strong>Утренний туман</strong><span>Природа снижает кортизол на 15%</span></figcaption>
+                </figure>
+                <figure class="gallery__item fade-in-up">
+                    <img src="images/lavender-field.jpg" alt="Лавандовое поле" class="gallery__img" loading="lazy">
+                    <figcaption><strong>Лавандовое поле</strong><span>Аромат лаванды снижает тревожность</span></figcaption>
+                </figure>
+                <figure class="gallery__item fade-in-up">
+                    <img src="images/calm-water.jpg" alt="Тихая вода" class="gallery__img" loading="lazy">
+                    <figcaption><strong>Тихая вода</strong><span>Вода символизирует поток и отпускание</span></figcaption>
+                </figure>
+                <figure class="gallery__item fade-in-up">
+                    <img src="images/forest-clouds.jpg" alt="Лесные лучи" class="gallery__img" loading="lazy">
+                    <figcaption><strong>Лесные лучи</strong><span>Shinrin-yoku — японская практика лесных ванн</span></figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="cta-card fade-in-up">
+                <span class="cta-card__sparkle">✦</span>
+                <h3>Начни свой путь к спокойствию.</h3>
+                <p>Пройди тест прямо сейчас — это займёт 3 минуты.</p>
+                <a href="#test" class="btn btn--primary">Начать <span class="btn__arrow">→</span></a>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer" role="contentinfo">
+    <div class="container">
+        <nav aria-label="Служебные ссылки">
+            <a href="privacy.html">Политика конфиденциальности</a>
+        </nav>
+        <div class="footer__divider"></div>
+        <p class="footer__copy">© 2026 «Стресс под контролем». Социальный проект для молодёжи. Сделано с заботой.</p>
+    </div>
+</footer>
+
+<div class="gallery-modal" id="gallery-modal" hidden>
+    <div class="gallery-modal__overlay" data-modal-close></div>
+    <div class="gallery-modal__content">
+        <button class="gallery-modal__close" data-modal-close aria-label="Закрыть">✕</button>
+        <img class="gallery-modal__img" src="" alt="">
+        <div class="gallery-modal__info">
+            <h3 class="gallery-modal__title"></h3>
+            <p class="gallery-modal__desc"></p>
+        </div>
+    </div>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
