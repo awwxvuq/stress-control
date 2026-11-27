@@ -68,7 +68,13 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
     padding: 0 var(--container-padding);
 }
 
-.decor { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+.decor {
+    opacity: 0.15;
+}
+.sparkle {
+    width: 60px !important;
+    height: 60px !important;
+}
 
 .sparkle { position: absolute; opacity: 0.35; }
 
