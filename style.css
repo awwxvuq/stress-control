@@ -869,24 +869,8 @@ body.js-ready .fade-in-up.visible { opacity: 1; transform: translateY(0); }
     .gallery-modal__title { font-size: 1.25rem; }
 }
 @media (max-width: 768px) {
-    .wave-line,
-    .flower {
+    .flower,
+    .wave-line {
         display: none !important;
-    }
-
-    body {
-        overscroll-behavior-y: none;
-    }
-
-    .header {
-        position: fixed;
-        top: 0;
-        left: 0;
-        right: 0;
-        background: rgba(247, 251, 254, 0.95);
-    }
-
-    .decor {
-        display: none;
     }
 }
