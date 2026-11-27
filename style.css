@@ -261,6 +261,10 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 .hero__blob-3 { width: 180px; height: 180px; background: radial-gradient(circle, var(--angel-mist) 0%, transparent 70%); top: 40%; right: 30%; animation: blobFloat 10s ease-in-out infinite 2s; }
 @keyframes blobFloat { 0%, 100% { transform: translate(0, 0) scale(1); } 50% { transform: translate(20px, -20px) scale(1.05); } }
 
+@keyframes flowerSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+
+@keyframes waveDrift { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(-20px); } }
+
 .hero__flower-aura {
     position: relative;
     width: 400px;
