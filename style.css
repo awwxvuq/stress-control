@@ -93,6 +93,34 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 @keyframes waveDrift { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(-20px); } }
 
 @media (max-width: 768px) {
+    @media (max-width: 768px) {
+    .signs-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        padding: 0 1.5rem;
+    }
+    .sign-card {
+        flex-direction: row;
+        height: auto;
+        padding: 1rem;
+        align-items: center;
+        gap: 1rem;
+    }
+    .sign-card__img {
+        width: 120px;
+        height: 120px;
+        flex-shrink: 0;
+        margin-bottom: 0;
+    }
+    .sign-card h4 {
+        font-size: 1.1rem;
+        margin-bottom: 0.25rem;
+    }
+    .sign-card p {
+        font-size: 0.85rem;
+        line-height: 1.4;
+    }
+}
     .sparkle-1 { width: 80px; height: 80px; }
     .sparkle-2 { width: 70px; height: 70px; }
     .sparkle-3 { width: 90px; height: 90px; }
