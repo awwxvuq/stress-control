@@ -78,14 +78,15 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
     0%, 100% { transform: translateX(5px) rotate(5deg); opacity: 0.35; }
     50% { transform: translateX(-5px) rotate(-5deg); opacity: 0.35; }
 }
-
 .header {
-    position: sticky;
+    position: fixed;
     top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
     background: rgba(247, 251, 254, 0.95);
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
-    z-index: 100;
     border-bottom: 1px solid rgba(201, 222, 239, 0.3);
 }
 .header__inner {
