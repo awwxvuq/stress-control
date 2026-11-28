@@ -28,6 +28,7 @@ html {
     zoom: 1.25;
     scroll-behavior: smooth;
     -webkit-text-size-adjust: 100%;
+    overflow-x: hidden;
 }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
