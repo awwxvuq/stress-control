@@ -41,7 +41,6 @@ body {
     background: linear-gradient(160deg, var(--whisper-ice) 0%, var(--angel-mist) 50%, var(--baby-blue) 100%);
     background-attachment: fixed;
     min-height: 100vh;
-    overflow-x: hidden;
     -webkit-font-smoothing: antialiased;
 }
 
