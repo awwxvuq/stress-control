@@ -184,7 +184,7 @@ main {
 .hero__flower-aura { position: relative; width: 400px; height: 400px; display: flex; align-items: center; justify-content: center; z-index: 2; }
 .hero__flower-glow { position: absolute; inset: -60px; border-radius: 50%; background: radial-gradient(circle at center, rgba(255, 255, 255, 0.85) 0%, rgba(201, 222, 239, 0.55) 25%, rgba(175, 203, 227, 0.3) 50%, rgba(175, 203, 227, 0.12) 70%, transparent 100%); filter: blur(25px); animation: auraPulse 9s ease-in-out infinite; }
 .hero__flower-glow::after { content: ''; position: absolute; inset: -120px; border-radius: 50%; background: radial-gradient(circle at center, rgba(175, 203, 227, 0.28) 0%, rgba(201, 222, 239, 0.15) 40%, transparent 70%); filter: blur(50px); animation: auraBreath 12s ease-in-out infinite; }
-.hero__flower-aura::before { content: ''; position: absolute; inset: -200px; border-radius: 50%; background: radial-gradient(circle at center, rgba(201, 222, 239, 0.1) 0%, transparent 60%); filter: blur(80px); z-index: 0; pointer-events: none; }
+.hero__flower-aura::before { content: ''; position: absolute; inset: -80px; border-radius: 50%; background: radial-gradient(circle at center, rgba(201, 222, 239, 0.1) 0%, transparent 60%); filter: blur(80px); z-index: 0; pointer-events: none; }
 .hero__flower-img { position: relative; width: 400px; height: 400px; object-fit: contain; filter: drop-shadow(0 8px 24px rgba(83, 104, 120, 0.18)) drop-shadow(0 0 30px rgba(175, 203, 227, 0.45)); animation: flowerFloat 30s linear infinite; z-index: 1; }
 @keyframes auraPulse { 0%, 100% { transform: scale(1); opacity: 0.85; } 50% { transform: scale(1.04); opacity: 1; } }
 @keyframes auraBreath { 0%, 100% { transform: scale(1); opacity: 0.6; } 50% { transform: scale(1.06); opacity: 0.85; } }
@@ -407,59 +407,6 @@ body.js-ready .fade-in-up.visible { opacity: 1; transform: translateY(0); }
     .gallery__img { height: 240px; }
     .cta-card { padding: 2.5rem 1.5rem; }
     .cta-card h3 { font-size: 1.5rem; }
-}
-
-html, body {
-    overflow-x: hidden !important;
-    max-width: 100vw !important;
-}
-
-* {
-    max-width: 100% !important;
-    box-sizing: border-box !important;
-}
-
-.decor {
-    overflow: hidden !important;
-}
-
-.sparkle {
-    max-width: 100px !important;
-}
-
-.signs-grid {
-    overflow: hidden !important;
-}
-
-.sign-card {
-    overflow: hidden !important;
-}
-
-.container {
-    max-width: 100% !important;
-    overflow: hidden !important;
-}
-
-@media (max-width: 768px) {
-    html, body {
-        overflow-x: hidden !important;
-        position: relative;
-    }
-    
-    .hero__inner,
-    .stats,
-    .signs-grid,
-    .about-action__columns,
-    .diary,
-    .gallery {
-        max-width: 100% !important;
-        overflow: hidden !important;
-    }
-    
-    .sign-card {
-        width: 100% !important;
-        max-width: 100% !important;
-    }
 }
 
 @media (prefers-reduced-motion: reduce) {
